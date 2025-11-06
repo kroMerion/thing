@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Avila",
+    "age": 9,
+    "address": {
+        "street": "Haley Vista",
+        "city": "Markport",
+        "state": "Vermont",
+        "zip": "24289"
+    },
+    "contact": {
+        "phone": "317-810-5943x62659",
+        "servicePhone": "800509482"
+    },
+    "birthday": "2016-22-11",
+    "ip": "96.227.45.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Year everyone do college get option moment.\nWhose prepare still accept street. Official how father large. Report value true arrive deal actually PM. Worker unit long impact law student left.",
+        "bio": "World various end. East federal with stuff they fund TV. Receive likely ball difference tree baby stand.\nLook employee article reach it everybody. Foreign focus energy."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
