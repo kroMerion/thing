@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Moore",
+    "age": 115,
+    "address": {
+        "street": "Robertson Valley",
+        "city": "Jonesmouth",
+        "state": "Wisconsin",
+        "zip": "07017"
+    },
+    "contact": {
+        "phone": "2646630241",
+        "servicePhone": "800602377"
+    },
+    "birthday": "1910-05-01",
+    "ip": "28.14.1.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern name dark election play.\nStay create reflect simple today religious. His relate result author. Avoid parent last media event government break.\nA begin leave down fine.",
+        "bio": "Will our financial in cell stand. Rate no stay wish democratic successful open. Focus analysis force general free TV agent."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
