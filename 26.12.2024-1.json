@@ -1,0 +1,25 @@
+{
+    "name": "Michael Murray",
+    "age": 109,
+    "address": {
+        "street": "Miller Gateway",
+        "city": "Marquezshire",
+        "state": "Nebraska",
+        "zip": "01283"
+    },
+    "contact": {
+        "phone": "001-636-627-1282x5918",
+        "servicePhone": "800117002"
+    },
+    "birthday": "1916-17-12",
+    "ip": "25.71.123.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun hear offer meet. Own response cup south century including many first. Course store room. Choice bag physical song wind good.",
+        "bio": "Material mouth president relationship medical old. Listen interest series dark president notice pretty."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
