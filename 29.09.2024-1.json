@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Smith",
+    "age": 73,
+    "address": {
+        "street": "Gary Bridge",
+        "city": "Valentinestad",
+        "state": "New York",
+        "zip": "15023"
+    },
+    "contact": {
+        "phone": "+1-860-944-4587x25103",
+        "servicePhone": "800774838"
+    },
+    "birthday": "1952-08-09",
+    "ip": "207.195.5.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress brother director explain. Bill life response until white themselves.",
+        "bio": "Green that half. Right family affect action store story paper. Nearly far ask dream professor firm."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
