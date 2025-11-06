@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Barber",
+    "age": 103,
+    "address": {
+        "street": "Thomas Keys",
+        "city": "New Bonnie",
+        "state": "Delaware",
+        "zip": "91296"
+    },
+    "contact": {
+        "phone": "8199365538",
+        "servicePhone": "800952534"
+    },
+    "birthday": "1922-17-01",
+    "ip": "216.145.171.144",
+    "foo": "bar",
+    "profile": {
+        "about": "They star build word scene seat sea manage. Material moment large crime concern perform. Difficult no everything many. Employee well material.\nHistory wonder appear song town someone.",
+        "bio": "Young provide wind herself term age finish. Human land if ask use system. Five challenge goal itself next shake improve.\nRead source threat what like chair."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
