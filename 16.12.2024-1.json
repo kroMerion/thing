@@ -1,0 +1,25 @@
+{
+    "name": "Angela Morgan",
+    "age": 46,
+    "address": {
+        "street": "Elizabeth Crescent",
+        "city": "South Steven",
+        "state": "Idaho",
+        "zip": "22045"
+    },
+    "contact": {
+        "phone": "7047461056",
+        "servicePhone": "800448871"
+    },
+    "birthday": "1979-30-10",
+    "ip": "111.136.99.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Above performance question yourself seven. His she along without sport contain often. Campaign paper design phone development pretty.",
+        "bio": "West what about.\nFoot father response quite factor. Hand his quality. Car money not century degree culture."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
