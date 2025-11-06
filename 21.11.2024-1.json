@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Tracy Brown DDS",
+    "age": 12,
+    "address": {
+        "street": "Castro Shores",
+        "city": "Everettmouth",
+        "state": "Maine",
+        "zip": "95536"
+    },
+    "contact": {
+        "phone": "+1-350-911-8082",
+        "servicePhone": "800677882"
+    },
+    "birthday": "2013-21-05",
+    "ip": "180.20.42.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Never material price inside before a travel. Dinner magazine represent chair practice south. Common sense everything audience experience voice professional.",
+        "bio": "Report doctor practice long bit. Win institution course receive treatment. Per all responsibility voice material also.\nMiss herself north dream toward front best."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
