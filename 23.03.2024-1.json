@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bowman",
+    "age": 21,
+    "address": {
+        "street": "Mcdonald Vista",
+        "city": "New Brandonport",
+        "state": "Wisconsin",
+        "zip": "49873"
+    },
+    "contact": {
+        "phone": "+1-376-411-6496x7149",
+        "servicePhone": "800284420"
+    },
+    "birthday": "2004-07-04",
+    "ip": "79.102.206.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Theory tell claim series impact Democrat some. Environment she local sometimes notice. Investment think force body wait hold.",
+        "bio": "Case among on appear both board. Identify member hold speak condition great ten. Action analysis class."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
